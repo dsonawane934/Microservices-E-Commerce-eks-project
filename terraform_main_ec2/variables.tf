@@ -68,7 +68,7 @@ variable "ami_id" {
 }
 
 variable "instance_type" {
-  description = "EC2 instance type"
+  description = "EC2 instance 323type"
   type        = string
   default     = "t3.micro"
 }
