@@ -3,10 +3,10 @@ provider "aws" {
 }
 
 resource "aws_s3_bucket" "bucket1" {
-  bucket = "aluruarumullaa1"
+  bucket = "dnyaneshwar14343123"
 
   tags = {
-    Name        = "aluruarumullaa1"
+    Name        = "dnyaneshwar14343123"
     Environment = "dev"
   }
 }
@@ -19,10 +19,10 @@ resource "aws_s3_bucket_versioning" "bucket1_versioning" {
 }
 
 resource "aws_s3_bucket" "bucket2" {
-  bucket = "arumullaaluruu1"
+  bucket = "dnyaneshwar26868123"
 
   tags = {
-    Name        = "arumullaaluruu1"
+    Name        = "dnyaneshwar26868123"
     Environment = "dev"
   }
 }
@@ -32,4 +32,8 @@ resource "aws_s3_bucket_versioning" "bucket2_versioning" {
   versioning_configuration {
     status = "Enabled"
   }
+}
+resource "aws_key_pair" "devops_key" {
+  key_name   = "devops-key"
+  public_key = file("C:/Users/DevOps/.ssh/id_ed25519.pub")
 }
